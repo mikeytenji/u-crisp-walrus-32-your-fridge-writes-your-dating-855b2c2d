@@ -13,11 +13,14 @@ https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2
 
 The fridge writes in earnest, like a real profile. "Generous:"
 promises a virtue, and the cake with your name on it sounds
-like proof. Then the proof turns: he ate the vowels off your
-name before you arrived. The reader is addressed directly
-twice, the fridge reports from inside itself with "in here",
-and the punchline sits in the final clause so the sentence
-ends on the joke instead of explaining it afterwards.
+like proof of it. Then the proof turns: he ate the vowels off
+your name before you arrived, and the fridge reports the
+sabotage in exactly the same tone as the compliment. The
+reader is addressed directly twice, first as the name on the
+cake and then as the person who arrived too late. "In here"
+keeps the fridge reporting from inside itself, and the
+punchline sits in the final clause, so the sentence ends on
+the joke instead of explaining it afterwards.
 
 ## Run
 
@@ -32,8 +35,10 @@ resolved against `MAKEFUN_BOT_DIR` or the script directory).
 
 The validator checks the raw line before anything is written:
 1 to 200 characters, one line, printable ASCII only, no URL,
-no hashtag, no leading or trailing whitespace, single spaces,
-one finished sentence with exactly one colon hinge, the beats
-in order (the earnest opening, the named cake, "in here",
-"ate the vowels", "before you arrived."), no digits, and only
-the opening G capitalised, keeping the deadpan profile voice.
+no hashtag, no handle, no leading or trailing whitespace,
+single spaces, one finished sentence with exactly one colon
+hinge and no exclamation, the beats in order and each exactly
+once (the earnest opening, the named cake, "in here", "ate
+the vowels", "before you arrived."), the reader addressed
+twice, no digits, and only the opening G capitalised, keeping
+the deadpan profile voice. A line that fails is never written.
