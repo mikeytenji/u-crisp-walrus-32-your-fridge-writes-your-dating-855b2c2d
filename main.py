@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
 """Your Fridge Writes Your Dating Profile - make.fun entry.
 
-The joke is a dating profile written in earnest by the fridge
-itself. It opens with a sincere selling point, "Generous:", then
-offers evidence from inside the fridge: a cake carrying the
-reader's name. The evidence quietly turns against the owner,
-because he ate the vowels off that name before the reader even
-arrived. The fridge stays deadpan the whole way through, which
-is what makes the confession funny instead of merely odd.
+The profile is written by the fridge, in earnest, from what it
+can see on its own shelves. It leads with a virtue, "Generous:",
+and backs the claim with evidence only a fridge could supply:
+a cake in here carrying the reader's name. Then the evidence
+turns. He ate the vowels off that name before the reader even
+arrived, so the selling point quietly becomes a confession.
 
-Three beats carry the line. The profile word promises a virtue.
-The named cake makes the scene specific and personal. The eaten
-vowels land last, in the final clause, so the punchline is the
-last thing read and nothing after it can soften it.
+The fridge never winks. That deadpan is the joke: a sincere
+profile voice reporting a small, specific act of sabotage as
+if it were a recommendation.
+
+Three beats carry the line, in order. The profile word
+promises a virtue. The named cake makes the scene personal.
+The eaten vowels land in the final clause, so the punchline
+is the last thing read and nothing after it softens it.
 """
 
 import os
@@ -44,9 +47,6 @@ def validate(text):
     assert "https://" not in lowered, "no URL"
     assert "www." not in lowered, "no URL"
     assert "#" not in text, "no hashtag"
-    # Shape pins: one finished sentence, one colon hinge after the
-    # earnest opening, and the beats in order so the punchline
-    # stays in the final clause where it lands hardest.
     assert text == " ".join(text.split()), "single spaces only"
     assert text.endswith("."), "finished sentence"
     assert text.count(".") == 1, "one sentence only"
@@ -58,6 +58,9 @@ def validate(text):
     assert "in here" in lowered, "fridge reporting from inside"
     assert "ate the vowels" in lowered, "punch beat present"
     assert text.endswith("before you arrived."), "punch ends the line"
+    # Shape pins: one finished sentence, one colon hinge after
+    # the earnest opening, and the beats in order so the punch
+    # stays in the final clause where it lands hardest.
     beats = [
         "generous:",
         "cake with your name on it",
