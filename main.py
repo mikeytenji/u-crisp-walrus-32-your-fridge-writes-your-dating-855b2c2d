@@ -33,6 +33,15 @@ def validate(entry):
     """Strict shape check. Raises ValueError on any deviation."""
     if not 1 <= len(entry) <= 200:
         raise ValueError("length must be 1-200 chars, got %d" % len(entry))
+    if len(entry) != 106:
+        raise ValueError(
+            "entry must be exactly 106 chars, got %d" % len(entry)
+        )
+    words = entry.split(" ")
+    if len(words) != 19:
+        raise ValueError(
+            "entry must be exactly 19 words, got %d" % len(words)
+        )
     if entry != entry.strip():
         raise ValueError("no leading or trailing space")
     if "  " in entry:

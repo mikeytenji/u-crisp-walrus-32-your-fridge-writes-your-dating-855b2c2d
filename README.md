@@ -19,7 +19,8 @@ has eaten. The tenderness is genuine, but the proof quietly
 turns: each named dinosaur was named on its way to being
 dinner, and the fridge reports that in exactly the same tone
 as the compliment. "In here" keeps the fridge reporting from
-inside itself, and the punch sits in the final clause, so the
+inside itself, and the punch sits in the final clause: he did
+not just eat the dinosaurs, he named every one first, so the
 sentence ends on the joke instead of explaining it afterwards.
 
 ## Run
@@ -34,7 +35,9 @@ python3 main.py
 resolved against `MAKEFUN_BOT_DIR` or the script directory).
 
 The validator checks the raw line before anything is written:
-1 to 200 characters, one line, printable ASCII only, no URL,
+1 to 200 characters in general, and for this entry exactly
+106 characters in exactly 19 words, one line, printable
+ASCII only, no URL,
 no hashtag, no handle, no leading or trailing space, single
 spaces, one finished sentence with exactly one colon hinge and
 no exclamation, the beats in order and each exactly once
